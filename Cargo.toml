@@ -1,6 +1,11 @@
 [package]
 name = "matatos"
-version = "0.1.0"
+version = "0.0.0"
 edition = "2024"
+authors = ["Glenn Wallace glennw-coding@proton.me"]
+description = "A fantasy operating system."
+keywords = ["kernel", "os"]
+categories = ["no-std", "operating-systems"]
+license-file = "LICENSE"
 
 [dependencies]
