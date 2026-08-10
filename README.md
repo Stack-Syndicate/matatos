@@ -1,4 +1,4 @@
-<img width=300 src="https://codeberg.org/Stack-Syndicate/matatos/raw/assets/logo.svg">
+<img width=300 src="https://codeberg.org/Stack-Syndicate/matatos/raw/assets/logo.png">
 
 [`crates.io`](https://crates.io/crates/matatos) [`docs.rs`](https://docs.rs/matatos) [`donate`](https://ko-fi.com/stacksyndicate)
 
