@@ -7,6 +7,6 @@ description = "A fantasy operating system."
 keywords = ["kernel", "os"]
 categories = ["no-std", "os"]
 repository = "https://codeberg.org/Stack-Syndicate/matatos"
-license = "MIT"
+license = "Apache-2.0"
 
 [dependencies]
